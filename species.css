@@ -1,0 +1,64 @@
+@font-face {
+		font-family: "normalheader";
+		src: url("fonts/RegularHeader.ttf");
+}
+
+table {
+		font-family: normalheader;
+		width: 1500px;
+		text-align: center;
+}
+
+table2 {
+		font-family: normalheader;
+		width: 1500px;
+		text-align: center;
+}
+
+#image {
+		border-radius: 5px;
+		border: 3px solid black;
+}
+
+#return:hover {
+		cursor: pointer;
+}
+
+#return {
+		position: fixed;
+		bottom: 20px;
+		right: 30px;
+		text-align: center;
+		font-family: normalheader;
+		color: white;
+		font-size: 15pt;
+		background-color: #ff3333;
+		border-radius: 10px;
+		width: 120px;
+		height: 30px;
+}
+
+#puddle {
+		font-size: 14pt;
+		background-color: #69cae0;
+}
+
+#diver {
+		font-size: 14pt;
+		background-color: #38688c;
+}
+
+#head {
+		background-color: #c7cfd6;
+}
+
+body {
+		background-color: #494b4d;
+}
+
+#puddler {
+		width: 750px;
+		height: 350px;
+		font-size: 14pt;
+		background-color: #69cae0;
+}

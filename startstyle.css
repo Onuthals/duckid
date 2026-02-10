@@ -1,0 +1,119 @@
+@font-face {
+		font-family: "normalheader";
+		src: url("fonts/RegularHeader.ttf");
+}
+
+header {
+		text-align: center;
+		font-size: 30pt;
+		font-family: normalheader;
+		z-index: 1;
+}	
+
+body {
+		background-image: url("images/background1.jpg");
+		background-size: 100%;
+}
+
+#f {
+		position: absolute;
+		top: 0px;
+		left: 836px;
+}
+
+#center {
+		font-family: normalheader;
+		margin-left: auto;
+		margin-right: auto;
+		height: 450px;
+		width: 800px;
+		background-color: #c7cfd6;
+		border: 3px solid black;
+		border-radius: 5px;
+}
+
+#start {
+		text-align: center;
+		font-family: normalheader;
+		color: white;
+		font-size: 30pt;
+		background-color: #1d6326;
+		border-radius: 10px;
+		width: 300px;
+		height: 60px;
+}
+
+#head {
+		text-align: center;
+		font-size: 30px;
+}
+
+#directions-container {
+		text-align: center;
+		font-size: 24px;
+}
+
+#species {
+		font-family: normalheader;
+		color: white;
+		font-size: 30pt;
+		background-color: #1d6326;
+		border-radius: 10px;
+		width: 300px;
+		height: 60px;
+}
+
+#button-container {
+		margin-left: 250px;
+		display: flex;
+		flex-direction: column; 
+		gap: 30px;
+}
+
+#directions {
+		text-align: center;
+		font-family: normalheader;
+		color: white;
+		font-size: 30pt;
+		background-color: #1d6326;
+		border-radius: 10px;
+		width: 300px;
+		height: 60px;
+}
+
+#return {
+	position: fixed;
+		bottom: 20px;
+		right: 30px;
+}
+
+#returner {
+		text-align: center;
+		font-family: normalheader;
+		color: white;
+		font-size: 15pt;
+		background-color: #ff3333;
+		border-radius: 10px;
+		width: 120px;
+		height: 30px;
+}
+
+#start:hover {
+		cursor: pointer;
+}
+
+#directions:hover {
+		cursor: pointer;
+}
+
+#species:hover {
+		cursor: pointer;
+}
+
+#returner:hover {
+		cursor: pointer;
+}
+
+a { 
+		text-decoration: none;
+}

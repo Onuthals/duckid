@@ -1,0 +1,56 @@
+<!doctype html>
+
+<html>
+	
+	<head>
+	<link rel="stylesheet" type="text/css" href="videostyle.css"/>
+	</head>
+
+	<header>
+		<h1>Waterfowl Identification Quiz</h1>
+		<h1 id="f">f</h1>
+	</header>
+
+<body>
+			
+		
+		
+		<div id="videoandform">
+		<p id="score" style="display: none;"></p>
+		<p id="outoften" style="display: none;"></p>
+		<p id="final-score" style="display: none;"></p>
+		
+		<div id="button-container">
+		<a href="start.html"><button id="homepage" style="display: none;">Back To Home</button></a>
+		<button id="play-again" style="display: none;" onclick="location.reload()">Play Again</button>
+		</div>
+		
+				<div id="video">
+					<video autoplay muted id="mySource" autoplay muted width=800px type="video/mp4" />
+				</div>
+
+					<div id="form-container">
+						<form id="answer-form" style="display:none;">
+							<label for="user-input">Select an option or start typing:</label>
+							<input list="options-list" id="user-input" name="user-input" placeholder="Start typing...">
+							<datalist id="options-list">
+							</datalist>
+							<button type="submit">Submit Answer</button>
+						</form>
+						<p id="result-message"></p>
+					</div>
+					
+					<div id="next-button">
+					<button id="next" style="display:none;">Next</button>
+					</div>
+		</div>
+
+<p id="correct-answer" style="display:none;"></p>
+
+<script src="twonum.js"></script>
+    
+				
+		<a href="start.html"><button id="return">Return</button></a>		
+</body>
+	
+</html>
